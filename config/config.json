@@ -1,0 +1,32 @@
+{
+    "credentials": {
+        "SuperIN": {
+            "username": "Pushp.SuperIN",
+            "password": "testrules@1234"
+        },
+        "AMM": {
+            "username": "Pushp.AMM",
+            "password": "testrules@1234"
+        },
+        "CPC": {
+            "username": "Pushp.CPC",
+            "password": "testrules@788"
+        },
+        "MM": {
+            "username": "Pushp.MM",
+            "password": "testrules@788"
+        },
+        "Vendor": {
+            "username": "Pushp.qa",
+            "password": "testrules@1234"
+        }
+
+    },
+    "baseURL": {
+        "QA": "https://tahtest.appiancloud.com/suite/"
+    },
+    "property": {
+        "ID": "91802177"
+    }
+
+}
